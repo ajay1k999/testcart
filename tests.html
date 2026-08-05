@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Book Diagnostic Tests | TestCart</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <header id="header">
+
+        <div class="container nav-container">
+
+            <a href="index.html" class="logo">
+
+                <img src="logo.png" alt="TestCart Logo">
+
+            </a>
+
+            <nav>
+
+                <ul id="menu">
+
+                    <li><a href="index.html">Home</a></li>
+
+                    <li><a href="about.html">About</a></li>
+
+                    <li><a href="index.html/#packages">Packages</a></li>
+
+                    <li><a href="index.html/#why">Why TestCart</a></li>
+
+                    <li><a href="index.html/#contact">Contact</a></li>
+
+                    <li>
+
+                        <a href="tests.html" class="book-btn">
+
+                            Book Test
+
+                        </a>
+
+                    </li>
+
+                </ul>
+
+            </nav>
+
+            <div class="menu-toggle">
+
+                <i class="fas fa-bars"></i>
+
+            </div>
+
+        </div>
+
+    </header>
+
+<section class="page-title">
+
+<h1>Book Diagnostic Tests</h1>
+
+<p>Select individual tests or complete health packages.</p>
+
+</section>
+
+
+
+<div class="booking-container">
+
+<div class="left-panel">
+
+<section class="section-box">
+    <h2>Health Packages</h2>
+    <div id="packageList" class="package-list"></div>
+</section>
+
+<section class="section-box">
+    <h2>Individual Tests</h2>
+    <div id="testList" class="tests-grid"></div>
+</section>
+
+</div>
+
+
+
+<!-- =========================== -->
+
+<div class="right-panel">
+
+<div class="summary-card">
+
+<h2>Selected Tests</h2>
+
+<ul id="selectedTests">
+
+<li>No tests selected</li>
+
+</ul>
+
+<h3>Total Selected :
+<span id="totalTests">0</span>
+
+</h3>
+
+<h3>Total Amount :
+<span id="totalAmount">₹0</span>
+
+</h3>
+
+</div>
+
+
+
+<div class="patient-card">
+
+<h2>Patient Details</h2>
+
+<form id="bookingForm">
+
+<input
+type="text"
+id="name" 
+placeholder="Patient Name"
+required>
+
+<input
+type="tel"
+id="phone" 
+placeholder="Phone Number"
+required>
+
+<input
+type="text"
+id="village" 
+placeholder="Village"
+required>
+
+<input
+type="hidden"
+id="testsData">
+
+<button type="submit">
+
+Book Test
+
+</button>
+
+</form>
+
+<div id="message"></div>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<footer>
+
+© 2025 TestCart. All Rights Reserved.
+
+</footer>
+
+<script src="tests.js"></script>
+
+</body>
+
+</html>
